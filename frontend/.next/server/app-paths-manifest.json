@@ -1,0 +1,7 @@
+{
+  "/login/page": "app/login/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js",
+  "/dashboard/dtfro/page": "app/dashboard/dtfro/page.js",
+  "/upload/page": "app/upload/page.js"
+}

@@ -1,0 +1,21 @@
+# ...existing code...
+
+# Ignore node_modules and build directories
+node_modules/
+build/
+dist/
+
+# Ignore environment files
+.env
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE specific files
+.idea/
+.vscode/
+
+# Ensure frontend directory is not ignored
+!frontend/
+!frontend/**
